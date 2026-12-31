@@ -2,7 +2,7 @@ function pad(value, length = 2) {
   return String(value).padStart(length, '0');
 }
 
-function getCountdown(now = new Date(), targetDate = new Date(2028, 0, 1, 0, 0, 0, 0)) {
+function getCountdown(now = new Date(), targetDate = new Date(2027, 0, 1, 0, 0, 0, 0)) {
   const distance = Math.max(0, targetDate.getTime() - now.getTime());
   const totalSeconds = Math.floor(distance / 1000);
 
@@ -21,7 +21,7 @@ if (typeof module !== 'undefined' && module.exports) {
 
 if (typeof document !== 'undefined') {
   (() => {
-    const targetDate = new Date(2028, 0, 1, 0, 0, 0, 0);
+    const targetDate = new Date(2027, 0, 1, 0, 0, 0, 0);
     const countdown = document.getElementById('countdown');
     const scene = document.getElementById('scene');
     const statusLabel = document.getElementById('status-label');
@@ -44,13 +44,13 @@ if (typeof document !== 'undefined') {
 
       countdown.setAttribute(
         'aria-label',
-        `${remaining.days} днів, ${remaining.hours} годин, ${remaining.minutes} хвилин, ${remaining.seconds} секунд до 1 січня 2028`,
+        `${remaining.days} днів, ${remaining.hours} годин, ${remaining.minutes} хвилин, ${remaining.seconds} секунд до 1 січня 2027`,
       );
 
       if (remaining.finished && !celebrated) {
         celebrated = true;
         document.body.classList.add('is-celebrating');
-        statusLabel.textContent = 'HAPPY NEW YEAR 2028';
+        statusLabel.textContent = 'HAPPY NEW YEAR 2027';
       }
     }
 

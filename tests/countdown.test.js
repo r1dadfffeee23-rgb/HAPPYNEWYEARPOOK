@@ -2,10 +2,10 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { getCountdown, pad } = require('../script.js');
 
-const target = new Date(2028, 0, 1, 0, 0, 0, 0);
+const target = new Date(2027, 0, 1, 0, 0, 0, 0);
 
-test('counts the final seconds before New Year 2028', () => {
-  const now = new Date(2027, 11, 31, 23, 59, 58, 0);
+test('counts the final seconds before New Year 2027', () => {
+  const now = new Date(2026, 11, 31, 23, 59, 58, 0);
 
   assert.deepEqual(getCountdown(now, target), {
     days: 0,
@@ -17,7 +17,7 @@ test('counts the final seconds before New Year 2028', () => {
 });
 
 test('breaks the remaining time into days, hours, minutes and seconds', () => {
-  const now = new Date(2027, 11, 30, 22, 34, 56, 0);
+  const now = new Date(2026, 11, 30, 22, 34, 56, 0);
 
   assert.deepEqual(getCountdown(now, target), {
     days: 1,
@@ -29,7 +29,7 @@ test('breaks the remaining time into days, hours, minutes and seconds', () => {
 });
 
 test('stops at zero after the target date', () => {
-  const now = new Date(2028, 0, 2, 12, 0, 0, 0);
+  const now = new Date(2027, 0, 2, 12, 0, 0, 0);
 
   assert.deepEqual(getCountdown(now, target), {
     days: 0,
