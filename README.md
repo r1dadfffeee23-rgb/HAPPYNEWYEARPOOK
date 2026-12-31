@@ -16,6 +16,10 @@ npm start
 PORT=3000 npm start
 ```
 
+## Cloudflare Worker
+
+`worker.js` — самодостатній Worker із HTML, CSS і JavaScript усередині. Для Cloudflare Dashboard достатньо скопіювати код цього файлу в редактор Workers і деплойте його. Node-сервер для Cloudflare не потрібен.
+
 ## Перевірки
 
 ```bash
