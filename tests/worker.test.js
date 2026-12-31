@@ -17,10 +17,12 @@ test('serves the self-contained 2027 countdown page', async () => {
 
   assert.equal(response.status, 200);
   assert.match(response.headers.get('content-type'), /text\/html/);
-  assert.match(body, /New Year 2027/);
+  assert.match(body, /Holiday 2027/);
   assert.match(body, /<style>/);
   assert.match(body, /<script>/);
-  assert.doesNotMatch(body, /styles\.css|script\.js/);
+  assert.match(body, /id="scene-3d"/);
+  assert.match(body, /class="holiday-lights"/);
+  assert.doesNotMatch(body, /styles\.css|holiday\.css|script\.js|scene3d\.js/);
 });
 
 test('supports HEAD requests', async () => {

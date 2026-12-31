@@ -74,7 +74,7 @@ if (typeof document !== 'undefined') {
     function initStarfield() {
       const canvas = document.getElementById('starfield');
       const context = canvas.getContext('2d');
-      const colors = ['#67e8f9', '#a78bfa', '#f0abfc', '#ffffff'];
+      const colors = ['#4ade80', '#ef4444', '#fbbf24', '#fff7ed'];
       let width = 0;
       let height = 0;
       let stars = [];

@@ -3,22 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#070516" />
-    <meta name="description" content="Яскравий 3D-відлік до Нового 2027 року." />
-    <title>New Year 2027 — Відлік до чуда</title>
+    <meta name="theme-color" content="#07150f" />
+    <meta name="description" content="Святковий червоно-зелений 3D-відлік до 2027 року." />
+    <title>Holiday 2027 — Святковий відлік</title>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="holiday.css" />
   </head>
   <body>
     <canvas id="starfield" aria-hidden="true"></canvas>
     <div class="ambient ambient-cyan" aria-hidden="true"></div>
     <div class="ambient ambient-pink" aria-hidden="true"></div>
     <div class="ambient ambient-violet" aria-hidden="true"></div>
+    <div class="holiday-lights" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
 
     <main class="app">
       <header class="topbar">
         <div class="brand">
           <span class="brand-mark" aria-hidden="true">✦</span>
-          <span>NEW YEAR <strong>2027</strong></span>
+          <span>HAPPY HOLIDAYS <strong>2027</strong></span>
         </div>
         <div class="status">
           <span class="status-dot" aria-hidden="true"></span>
@@ -27,11 +32,12 @@
       </header>
 
       <section class="hero" aria-labelledby="hero-title">
-        <div class="eyebrow"><span aria-hidden="true"></span> THE MAGIC IS COMING <span aria-hidden="true"></span></div>
-        <h1 id="hero-title">ДО НОВОГО РОКУ</h1>
+        <div class="eyebrow"><span aria-hidden="true"></span> HOLIDAY COUNTDOWN <span aria-hidden="true"></span></div>
+        <h1 id="hero-title">ДО СВЯТА</h1>
         <p class="subtitle">Кілька секунд — і все починається</p>
 
         <div class="scene" id="scene">
+          <canvas id="scene-3d" aria-hidden="true"></canvas>
           <div class="scene-glow" aria-hidden="true"></div>
           <div class="orbit orbit-one" aria-hidden="true"></div>
           <div class="orbit orbit-two" aria-hidden="true"></div>
@@ -71,11 +77,12 @@
       <footer class="footer">
         <span>MADE FOR THE MAGIC</span>
         <span class="footer-line" aria-hidden="true"></span>
-        <span>LET’S RING IN 2027</span>
+        <span>LET’S CELEBRATE 2027</span>
       </footer>
     </main>
 
     <noscript>Увімкніть JavaScript, щоб побачити живий відлік.</noscript>
+    <script src="scene3d.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
