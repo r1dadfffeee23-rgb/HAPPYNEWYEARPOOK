@@ -1,0 +1,10 @@
+{
+  "name": "happynewyearpook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A bright 3D countdown to New Year 2027",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
